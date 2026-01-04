@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Fidan | Kişisel Site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #fdfbfb, #ebedee);
+      color: #333;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #2e7d32;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .card h2 {
+      margin-bottom: 15px;
+      color: #2e7d32;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 25px;
+      background: #2e7d32;
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      transition: 0.3s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover {
+      background: #1b5e20;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      opacity: 0.7;
+      font-size: 0.9rem;
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 15px;
+      font-style: italic;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Fidan 🌿</h1>
+    <p>Sadelik, zarafet ve doğallık</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Hakkımda</h2>
+      <p>
+        Merhaba, ben Fidan. Kendimi geliştirmeyi, öğrenmeyi ve üretmeyi seviyorum.
+        Bu site benim küçük dijital alanım.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>İlgi Alanlarım</h2>
+      <p>• Kişisel gelişim<br>
+         • Tasarım & estetik<br>
+         • Doğa ve minimal yaşam</p>
+    </div>
+
+    <div class="card">
+      <h2>Mesaj</h2>
+      <button class="btn" onclick="mesajGoster()">Tıkla</button>
+      <div id="mesaj" class="hidden">
+        “Her şey küçük bir fidanla başlar.”
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Fidan | GitHub Pages
+  </footer>
+
+  <script>
+    function mesajGoster() {
+      const mesaj = document.getElementById("mesaj");
+      mesaj.classList.toggle("hidden");
+    }
+  </script>
+
+</body>
+</html>
